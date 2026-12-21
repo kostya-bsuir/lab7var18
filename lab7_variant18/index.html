@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NovaGrid — студия веб-разработки, UI/UX дизайна и адаптивной верстки. Создаем современные сайты, лендинги и цифровые продукты под ключ.">
+  <meta name="keywords" content="веб-разработка, создание сайтов, адаптивная верстка, UI UX дизайн, лендинг под ключ, студия дизайна, frontend разработка">
+  <meta name="author" content="NovaGrid Studio">
+  <title>NovaGrid — Студия веб-разработки и UI/UX дизайна</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="NovaGrid — на главную">
+        <span class="logo-mark" aria-hidden="true">
+          <i class="fa-solid fa-layer-group"></i>
+        </span>
+        <span class="logo-text">NovaGrid</span>
+      </a>
+
+      <button class="burger-btn" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mainNav">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Основная навигация">
+        <ul class="nav-list">
+          <li><a href="#projects" class="nav-link"><i class="fa-solid fa-grid-2" aria-hidden="true"></i>Проекты</a></li>
+          <li><a href="#news" class="nav-link"><i class="fa-regular fa-newspaper" aria-hidden="true"></i>Новости</a></li>
+          <li><a href="#reviews" class="nav-link"><i class="fa-regular fa-comments" aria-hidden="true"></i>Отзывы</a></li>
+          <li><a href="#contacts" class="nav-link nav-link-cta"><i class="fa-regular fa-envelope" aria-hidden="true"></i>Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="container">
+      <section class="intro-bar" aria-label="О студии">
+        <h1 class="page-title">Создаем быстрые и адаптивные веб-интерфейсы</h1>
+        <p class="page-subtitle">Проектируем посадочные страницы, корпоративные порталы и дизайн-системы с чистым кодом и вниманием к деталям.</p>
+      </section>
+
+      <div class="content-layout">
+        <section class="cards-column" id="projects" aria-labelledby="projects-heading">
+          <h2 id="projects-heading" class="section-heading">
+            <i class="fa-solid fa-rocket" aria-hidden="true"></i> Избранные направления
+          </h2>
+
+          <div class="cards-grid">
+            <article class="card">
+              <div class="card-media" aria-hidden="true">
+                <i class="fa-solid fa-desktop"></i>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Посадочные страницы</h3>
+                <p class="card-text">Высококонверсионные лендинги с продуманной структурой, адаптивной сеткой и оптимизированной скоростью загрузки.</p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media" aria-hidden="true">
+                <i class="fa-solid fa-pen-ruler"></i>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">UI/UX прототипирование</h3>
+                <p class="card-text">Интерактивные макеты в Figma, тестирование пользовательских сценариев и создание масштабируемых дизайн-систем.</p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media" aria-hidden="true">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">Адаптивная верстка</h3>
+                <p class="card-text">Безупречное отображение на смартфонах, планшетах и широкоформатных мониторах по методологии Mobile First.</p>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="card-media" aria-hidden="true">
+                <i class="fa-solid fa-gauge-high"></i>
+              </div>
+              <div class="card-body">
+                <h3 class="card-title">SEO и валидация</h3>
+                <p class="card-text">Семантический HTML5, настройка метатегов, проверка на соответствие стандартам W3C и базовое ускорение Core Web Vitals.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <aside class="sidebar-column" id="news" aria-labelledby="news-heading">
+          <h2 id="news-heading" class="section-heading">
+            <i class="fa-solid fa-bolt" aria-hidden="true"></i> Лента студии
+          </h2>
+
+          <div class="sidebar-list">
+            <article class="sidebar-item">
+              <time class="sidebar-date" datetime="2026-12-18"><i class="fa-regular fa-calendar" aria-hidden="true"></i> 18 декабря 2026</time>
+              <h3 class="sidebar-title">Запустили портал для «СеверЛогистик»</h3>
+              <p class="sidebar-text">Полностью переработали интерфейс личного кабинета и сократили время загрузки страниц на 42%.</p>
+            </article>
+
+            <article class="sidebar-item">
+              <time class="sidebar-date" datetime="2026-12-10"><i class="fa-regular fa-calendar" aria-hidden="true"></i> 10 декабря 2026</time>
+              <h3 class="sidebar-title">Обновили внутреннюю дизайн-систему</h3>
+              <p class="sidebar-text">Добавили готовые токены цветовых палитр и расширенную библиотеку иконочных компонентов Font Awesome.</p>
+            </article>
+
+            <article class="sidebar-item">
+              <time class="sidebar-date" datetime="2026-11-29"><i class="fa-regular fa-calendar" aria-hidden="true"></i> 29 ноября 2026</time>
+              <h3 class="sidebar-title">Валидация и доступность (WCAG)</h3>
+              <p class="sidebar-text">Внедрили обязательный чек-лист проверки контрастности, клавиатурной навигации и валидности кода.</p>
+            </article>
+          </div>
+        </aside>
+      </div>
+
+      <section class="slider-section" id="reviews" aria-label="Слайдер кейсов и отзывов">
+        <div class="slider-container">
+          <button class="slider-btn slider-prev" id="prevBtn" type="button" aria-label="Предыдущий слайд">
+            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+          </button>
+
+          <div class="slider-track-wrapper">
+            <div class="slider-track" id="sliderTrack">
+              <div class="slide is-active">
+                <p class="slide-label"><i class="fa-solid fa-quote-left" aria-hidden="true"></i> Кейс 1 из 3</p>
+                <h2 class="slide-title">Редизайн интернет-магазина «Атлас»</h2>
+                <p class="slide-text">«После запуска новой адаптивной версии конверсия с мобильных устройств выросла на 28%, а показатель отказов заметно снизился.»</p>
+              </div>
+              <div class="slide">
+                <p class="slide-label"><i class="fa-solid fa-quote-left" aria-hidden="true"></i> Кейс 2 из 3</p>
+                <h2 class="slide-title">Образовательная платформа «Вектор»</h2>
+                <p class="slide-text">«Команда NovaGrid спроектировала удобную навигацию по курсам и передала чистый, хорошо документированный код.»</p>
+              </div>
+              <div class="slide">
+                <p class="slide-label"><i class="fa-solid fa-quote-left" aria-hidden="true"></i> Кейс 3 из 3</p>
+                <h2 class="slide-title">Корпоративный сайт «Грань Архитектура»</h2>
+                <p class="slide-text">«Минималистичный стиль, выверенная типографика и быстрая работа на всех экранах — именно то, что мы искали.»</p>
+              </div>
+            </div>
+          </div>
+
+          <button class="slider-btn slider-next" id="nextBtn" type="button" aria-label="Следующий слайд">
+            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Выбор слайда">
+          <button class="dot is-active" type="button" role="tab" aria-selected="true" aria-label="Слайд 1" data-index="0"></button>
+          <button class="dot" type="button" role="tab" aria-selected="false" aria-label="Слайд 2" data-index="1"></button>
+          <button class="dot" type="button" role="tab" aria-selected="false" aria-label="Слайд 3" data-index="2"></button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 NovaGrid Studio. Лабораторная работа №7, вариант 18.</p>
+      <div class="footer-links">
+        <a href="mailto:hello@novagrid.example" aria-label="Написать на почту"><i class="fa-regular fa-envelope" aria-hidden="true"></i> hello@novagrid.example</a>
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
